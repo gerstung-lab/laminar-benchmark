@@ -1,0 +1,1331 @@
+method,task,fold_seed,fold,score
+Laminar,cell type,0,0,0.5275693785881551
+Laminar,cell type,0,1,0.5646673032878936
+Laminar,cell type,0,2,0.7185975343521361
+Laminar,cell type,0,3,0.6810809836235642
+Laminar,cell type,0,4,0.7150298598252675
+Laminar,cell type,0,5,0.800427566421654
+Laminar,cell type,0,6,0.6102822173882553
+Laminar,cell type,0,7,0.7442831259915468
+Laminar,cell type,0,8,0.7291223665851913
+Laminar,cell type,0,9,0.7903040427448621
+Laminar,cell type,0,10,0.6329401417248258
+Laminar,cell type,0,11,0.8433506096860066
+Laminar,cell type,0,12,0.5713511783871419
+Laminar,cell type,0,13,0.5988002541185381
+Laminar,cell type,0,14,0.6996958656611194
+Laminar,cell type,0,15,0.6248914311292099
+Laminar,cell type,0,16,0.7620282489372984
+Laminar,cell type,0,17,0.780825719016707
+Laminar,cell type,0,18,0.6442845219671728
+Laminar,cell type,0,19,0.8322740765604567
+Laminar,cell type,1,0,0.7607818122844671
+Laminar,cell type,1,1,0.7588447593260542
+Laminar,cell type,1,2,0.7589393667227521
+Laminar,cell type,1,3,0.6051354253618272
+Laminar,cell type,1,4,0.5590583022776455
+Laminar,cell type,1,5,0.7032233098697734
+Laminar,cell type,1,6,0.7948506017989029
+Laminar,cell type,1,7,0.6563188657253555
+Laminar,cell type,1,8,0.6877213347516568
+Laminar,cell type,1,9,0.7101686559343126
+Laminar,cell type,1,10,0.7212684016200578
+Laminar,cell type,1,11,0.7799159272404452
+Laminar,cell type,1,12,0.5317512157313246
+Laminar,cell type,1,13,0.7722055563170164
+Laminar,cell type,1,14,0.6682423646729884
+Laminar,cell type,1,15,0.6711929684803324
+Laminar,cell type,1,16,0.6279277305565101
+Laminar,cell type,1,17,0.5977106442468519
+Laminar,cell type,1,18,0.7669178340039439
+Laminar,cell type,1,19,0.5380393831851552
+Laminar,gene imputation,0,0,0.6076208515659918
+Laminar,gene imputation,0,1,0.6837088154323804
+Laminar,gene imputation,0,2,0.6721539813722893
+Laminar,gene imputation,0,3,0.8051658657623278
+Laminar,gene imputation,0,4,0.7765510442713109
+Laminar,pathology region,0,0,0.4101868981547295
+Laminar,pathology region,0,1,0.6171212623708644
+Laminar,pathology region,0,2,0.3821521909974162
+Laminar,pathology region,0,3,0.33731370711981984
+Laminar,pathology region,0,4,0.1884438870499664
+Laminar,pathology region,0,5,0.3207270109262712
+Laminar,pathology region,0,6,0.14959887516325185
+Laminar,pathology region,0,7,0.5150331767205536
+Laminar,pathology region,0,8,0.41640993311866287
+Laminar,pathology region,0,9,0.31385492866549836
+Laminar,pathology region,0,10,0.4007586743994727
+Laminar,pathology region,0,11,0.29974943217877464
+Laminar,pathology region,0,12,0.47423126394871723
+Laminar,pathology region,0,13,0.9961795606494747
+Laminar,pathology region,0,14,0.8875964738909256
+Laminar,pathology region,0,15,0.2585808186140358
+Laminar,pathology region,0,16,0.44098173481971686
+Laminar,pathology region,0,17,0.46300743722140725
+Laminar,pathology region,0,18,0.34441186479795444
+Laminar,pathology region,0,19,0.6875617544252844
+Laminar,region composition,0,0,0.9065044568581935
+Laminar,region composition,0,1,0.8962979265369796
+Laminar,region composition,0,2,0.9301250659421431
+Laminar,region composition,0,3,0.9176782222439993
+Laminar,region composition,0,4,0.8755807519675146
+Laminar,region composition,0,5,0.8278453485570637
+Laminar,region composition,0,6,0.8590299566617509
+Laminar,region composition,0,7,0.8018557369786361
+Laminar,region composition,0,8,0.8982345050680861
+Laminar,region composition,0,9,0.8984815168277512
+Laminar,region composition,0,10,0.863739013581081
+Laminar,region composition,0,11,0.9110489449120486
+Laminar,region composition,0,12,0.8831458873472345
+Laminar,region composition,0,13,0.9072728623461644
+Laminar,region composition,0,14,0.913141354124602
+Laminar,region composition,0,15,0.8419024623290778
+Laminar,region composition,0,16,0.8967586469234287
+Laminar,region composition,0,17,0.8996790403292764
+Laminar,region composition,0,18,0.8705316739332712
+Laminar,region composition,0,19,0.8782381879329654
+Laminar,breast niche,0,0,0.7732593128832216
+Laminar,breast niche,0,1,0.808778288878414
+Laminar,breast niche,0,2,0.6436963215038082
+Laminar,breast niche,0,3,0.402904679664047
+scGPT-spatial,cell type,0,0,0.5626233318774254
+scGPT-spatial,cell type,0,1,0.6406386356159296
+scGPT-spatial,cell type,0,2,0.7528719312452491
+scGPT-spatial,cell type,0,3,0.6682690137191408
+scGPT-spatial,cell type,0,4,0.7935400083245966
+scGPT-spatial,cell type,0,5,0.8083098368340506
+scGPT-spatial,cell type,0,6,0.6994728364221833
+scGPT-spatial,cell type,0,7,0.6935296505959719
+scGPT-spatial,cell type,0,8,0.7359350480007437
+scGPT-spatial,cell type,0,9,0.8454316684672106
+scGPT-spatial,cell type,0,10,0.7657144214786032
+scGPT-spatial,cell type,0,11,0.8769241527195463
+scGPT-spatial,cell type,0,12,0.6854275165135735
+scGPT-spatial,cell type,0,13,0.5645201953917102
+scGPT-spatial,cell type,0,14,0.7751067352844321
+scGPT-spatial,cell type,0,15,0.6176914366229193
+scGPT-spatial,cell type,0,16,0.7980138378032925
+scGPT-spatial,cell type,0,17,0.8296108584893335
+scGPT-spatial,cell type,0,18,0.70004091230909
+scGPT-spatial,cell type,0,19,0.8811396710307475
+scGPT-spatial,cell type,1,0,0.8320116453984499
+scGPT-spatial,cell type,1,1,0.8032104739247566
+scGPT-spatial,cell type,1,2,0.7705240909694412
+scGPT-spatial,cell type,1,3,0.5971223909101546
+scGPT-spatial,cell type,1,4,0.6347099494676433
+scGPT-spatial,cell type,1,5,0.7293488430264983
+scGPT-spatial,cell type,1,6,0.8418449050474971
+scGPT-spatial,cell type,1,7,0.7950716593710636
+scGPT-spatial,cell type,1,8,0.6146559735203652
+scGPT-spatial,cell type,1,9,0.7727348791513076
+scGPT-spatial,cell type,1,10,0.6909438147258594
+scGPT-spatial,cell type,1,11,0.7093621875979245
+scGPT-spatial,cell type,1,12,0.6051519847401822
+scGPT-spatial,cell type,1,13,0.7990318654756182
+scGPT-spatial,cell type,1,14,0.7232405006101358
+scGPT-spatial,cell type,1,15,0.7416560757625197
+scGPT-spatial,cell type,1,16,0.6123584827459324
+scGPT-spatial,cell type,1,17,0.6845671299035088
+scGPT-spatial,cell type,1,18,0.7820042267301398
+scGPT-spatial,cell type,1,19,0.6677045363627935
+scGPT-spatial,gene imputation,0,0,0.6644134285369999
+scGPT-spatial,gene imputation,0,1,0.7209741306938452
+scGPT-spatial,gene imputation,0,2,0.7145913914923013
+scGPT-spatial,gene imputation,0,3,0.843285359971536
+scGPT-spatial,gene imputation,0,4,0.8092245139807094
+scGPT-spatial,pathology region,0,0,0.45828770278532005
+scGPT-spatial,pathology region,0,1,0.5101219804742355
+scGPT-spatial,pathology region,0,2,0.4224422039514943
+scGPT-spatial,pathology region,0,3,0.34195145202920146
+scGPT-spatial,pathology region,0,4,0.18525596747167117
+scGPT-spatial,pathology region,0,5,0.34986296773136755
+scGPT-spatial,pathology region,0,6,0.15410511041627414
+scGPT-spatial,pathology region,0,7,0.3890835442119853
+scGPT-spatial,pathology region,0,8,0.4399084213355251
+scGPT-spatial,pathology region,0,9,0.34361452440429724
+scGPT-spatial,pathology region,0,10,0.4551045551420341
+scGPT-spatial,pathology region,0,11,0.3258829165998269
+scGPT-spatial,pathology region,0,12,0.17334850310929276
+scGPT-spatial,pathology region,0,13,0.9842602174440739
+scGPT-spatial,pathology region,0,14,0.8044848573175774
+scGPT-spatial,pathology region,0,15,0.30514439112773667
+scGPT-spatial,pathology region,0,16,0.3489655166664108
+scGPT-spatial,pathology region,0,17,0.5506488653013655
+scGPT-spatial,pathology region,0,18,0.20253801341022556
+scGPT-spatial,pathology region,0,19,0.546898661544777
+scGPT-spatial,region composition,0,0,0.8256496368407596
+scGPT-spatial,region composition,0,1,0.8482126550164013
+scGPT-spatial,region composition,0,2,0.8833655302843731
+scGPT-spatial,region composition,0,3,0.8597508023910225
+scGPT-spatial,region composition,0,4,0.8192770072051276
+scGPT-spatial,region composition,0,5,0.7591753399042952
+scGPT-spatial,region composition,0,6,0.810620949293919
+scGPT-spatial,region composition,0,7,0.5810484161425165
+scGPT-spatial,region composition,0,8,0.8361251934253907
+scGPT-spatial,region composition,0,9,0.8737546013142227
+scGPT-spatial,region composition,0,10,0.8222556199584159
+scGPT-spatial,region composition,0,11,0.7980998128728797
+scGPT-spatial,region composition,0,12,0.8338787888439224
+scGPT-spatial,region composition,0,13,0.8069322788677987
+scGPT-spatial,region composition,0,14,0.852073928911849
+scGPT-spatial,region composition,0,15,0.8049402410491407
+scGPT-spatial,region composition,0,16,0.8397146011432098
+scGPT-spatial,region composition,0,17,0.8431117319552467
+scGPT-spatial,region composition,0,18,0.7704145736721791
+scGPT-spatial,region composition,0,19,0.6287985727203249
+scGPT-spatial,breast niche,0,0,0.8009573815483821
+scGPT-spatial,breast niche,0,1,0.6550480060063668
+scGPT-spatial,breast niche,0,2,0.737056392805056
+scGPT-spatial,breast niche,0,3,0.37683558173759946
+SToFM-CE,cell type,0,0,0.5174692877317102
+SToFM-CE,cell type,0,1,0.6497983435928066
+SToFM-CE,cell type,0,2,0.7362941045183659
+SToFM-CE,cell type,0,3,0.6001657021560769
+SToFM-CE,cell type,0,4,0.6971373121862973
+SToFM-CE,cell type,0,5,0.7682839061542187
+SToFM-CE,cell type,0,6,0.6443044381449217
+SToFM-CE,cell type,0,7,0.7030943671927532
+SToFM-CE,cell type,0,8,0.7463064331761937
+SToFM-CE,cell type,0,9,0.8055777036648029
+SToFM-CE,cell type,0,10,0.6192245425148941
+SToFM-CE,cell type,0,11,0.8592120734826433
+SToFM-CE,cell type,0,12,0.5851396759667523
+SToFM-CE,cell type,0,13,0.5834492946457129
+SToFM-CE,cell type,0,14,0.7257237712607013
+SToFM-CE,cell type,0,15,0.619489811793395
+SToFM-CE,cell type,0,16,0.777756138873002
+SToFM-CE,cell type,0,17,0.7880252907399723
+SToFM-CE,cell type,0,18,0.6723712215443758
+SToFM-CE,cell type,0,19,0.8466527146300145
+SToFM-CE,cell type,1,0,0.7941878074501137
+SToFM-CE,cell type,1,1,0.7743884751450795
+SToFM-CE,cell type,1,2,0.73223871539951
+SToFM-CE,cell type,1,3,0.6321130876339741
+SToFM-CE,cell type,1,4,0.5163553039200744
+SToFM-CE,cell type,1,5,0.7137449496687335
+SToFM-CE,cell type,1,6,0.8164294588920616
+SToFM-CE,cell type,1,7,0.6513050040132877
+SToFM-CE,cell type,1,8,0.6684538689973465
+SToFM-CE,cell type,1,9,0.7230686045329328
+SToFM-CE,cell type,1,10,0.6976340209657196
+SToFM-CE,cell type,1,11,0.7912842818501576
+SToFM-CE,cell type,1,12,0.4646951366509609
+SToFM-CE,cell type,1,13,0.7994227225114031
+SToFM-CE,cell type,1,14,0.6503526738213891
+SToFM-CE,cell type,1,15,0.6856126612274674
+SToFM-CE,cell type,1,16,0.6025856315205181
+SToFM-CE,cell type,1,17,0.6140800714935692
+SToFM-CE,cell type,1,18,0.7504848259390968
+SToFM-CE,cell type,1,19,0.5893337288374405
+SToFM-CE,gene imputation,0,0,0.5629780145971537
+SToFM-CE,gene imputation,0,1,0.6690908172681275
+SToFM-CE,gene imputation,0,2,0.6545370736479218
+SToFM-CE,gene imputation,0,3,0.7848825337686689
+SToFM-CE,gene imputation,0,4,0.7468878834682258
+SToFM-CE,pathology region,0,0,0.4026904244087932
+SToFM-CE,pathology region,0,1,0.48004094600176456
+SToFM-CE,pathology region,0,2,0.39707856423384363
+SToFM-CE,pathology region,0,3,0.3867168870298812
+SToFM-CE,pathology region,0,4,0.22227481216565523
+SToFM-CE,pathology region,0,5,0.3214782770139842
+SToFM-CE,pathology region,0,6,0.1546772044311827
+SToFM-CE,pathology region,0,7,0.33169080656961625
+SToFM-CE,pathology region,0,8,0.41443228797305154
+SToFM-CE,pathology region,0,9,0.28810886538699143
+SToFM-CE,pathology region,0,10,0.4671767550690345
+SToFM-CE,pathology region,0,11,0.21231501183244672
+SToFM-CE,pathology region,0,12,0.39698403950802974
+SToFM-CE,pathology region,0,13,0.9831433998100665
+SToFM-CE,pathology region,0,14,0.7337777616787019
+SToFM-CE,pathology region,0,15,0.3022347491796755
+SToFM-CE,pathology region,0,16,0.33652812188472314
+SToFM-CE,pathology region,0,17,0.4543207859731781
+SToFM-CE,pathology region,0,18,0.18856492100901512
+SToFM-CE,pathology region,0,19,0.5411684866269008
+SToFM-CE,region composition,0,0,0.8722886310339346
+SToFM-CE,region composition,0,1,0.8570051893212312
+SToFM-CE,region composition,0,2,0.9017843660574121
+SToFM-CE,region composition,0,3,0.8656063630602459
+SToFM-CE,region composition,0,4,0.8369960305479061
+SToFM-CE,region composition,0,5,0.8104374541223737
+SToFM-CE,region composition,0,6,0.7955109152830108
+SToFM-CE,region composition,0,7,0.5871280742173787
+SToFM-CE,region composition,0,8,0.8188501840012402
+SToFM-CE,region composition,0,9,0.8608164237259143
+SToFM-CE,region composition,0,10,0.8117439791679105
+SToFM-CE,region composition,0,11,0.8239646843767674
+SToFM-CE,region composition,0,12,0.8380480344104022
+SToFM-CE,region composition,0,13,0.7977400582655987
+SToFM-CE,region composition,0,14,0.8551866205304227
+SToFM-CE,region composition,0,15,0.784528476339434
+SToFM-CE,region composition,0,16,0.8157322847717463
+SToFM-CE,region composition,0,17,0.8360222243269093
+SToFM-CE,region composition,0,18,0.75999841011587
+SToFM-CE,region composition,0,19,0.7623655708575526
+SToFM-CE,breast niche,0,0,0.7110992879965344
+SToFM-CE,breast niche,0,1,0.5083767598638715
+SToFM-CE,breast niche,0,2,0.62311618862421
+SToFM-CE,breast niche,0,3,0.3004020497821689
+Nicheformer,cell type,0,0,0.5573214315262122
+Nicheformer,cell type,0,1,0.6369315589152068
+Nicheformer,cell type,0,2,0.7493580124202724
+Nicheformer,cell type,0,3,0.6329583675045464
+Nicheformer,cell type,0,4,0.7300085843950598
+Nicheformer,cell type,0,5,0.7977279458884956
+Nicheformer,cell type,0,6,0.6699539757625618
+Nicheformer,cell type,0,7,0.7009740983182836
+Nicheformer,cell type,0,8,0.768726746301169
+Nicheformer,cell type,0,9,0.8286206382895672
+Nicheformer,cell type,0,10,0.76707907259525
+Nicheformer,cell type,0,11,0.8747077203101274
+Nicheformer,cell type,0,12,0.5811652974198916
+Nicheformer,cell type,0,13,0.6064654258714053
+Nicheformer,cell type,0,14,0.7090104475147028
+Nicheformer,cell type,0,15,0.6215291749890938
+Nicheformer,cell type,0,16,0.6414904359020258
+Nicheformer,cell type,0,17,0.8141371770695156
+Nicheformer,cell type,0,18,0.6260446777523755
+Nicheformer,cell type,0,19,0.8639319702499252
+Nicheformer,cell type,1,0,0.6623973619391652
+Nicheformer,cell type,1,1,0.7898484321473612
+Nicheformer,cell type,1,2,0.7597590508555889
+Nicheformer,cell type,1,3,0.658853746807722
+Nicheformer,cell type,1,4,0.6026502469483649
+Nicheformer,cell type,1,5,0.7367766078095062
+Nicheformer,cell type,1,6,0.8306844739033815
+Nicheformer,cell type,1,7,0.6857431391197476
+Nicheformer,cell type,1,8,0.6228665892186119
+Nicheformer,cell type,1,9,0.7226614103868793
+Nicheformer,cell type,1,10,0.6897218199702414
+Nicheformer,cell type,1,11,0.777961627443941
+Nicheformer,cell type,1,12,0.6109459054485425
+Nicheformer,cell type,1,13,0.8101003388330009
+Nicheformer,cell type,1,14,0.6444649927124345
+Nicheformer,cell type,1,15,0.6547090544377357
+Nicheformer,cell type,1,16,0.6132827009861308
+Nicheformer,cell type,1,17,0.6388769905303923
+Nicheformer,cell type,1,18,0.7571530153025076
+Nicheformer,cell type,1,19,0.616570548624511
+Nicheformer,gene imputation,0,0,0.5836155248107868
+Nicheformer,gene imputation,0,1,0.6643806247952347
+Nicheformer,gene imputation,0,2,0.6534305590686821
+Nicheformer,gene imputation,0,3,0.7885733809754307
+Nicheformer,gene imputation,0,4,0.7060894794476451
+Nicheformer,pathology region,0,0,0.40559995028263046
+Nicheformer,pathology region,0,1,0.4782283192909242
+Nicheformer,pathology region,0,2,0.3836039452387648
+Nicheformer,pathology region,0,3,0.3300492141350347
+Nicheformer,pathology region,0,4,0.2531956095966923
+Nicheformer,pathology region,0,5,0.2966432352361607
+Nicheformer,pathology region,0,6,0.17518795139816148
+Nicheformer,pathology region,0,7,0.3856853945266951
+Nicheformer,pathology region,0,8,0.44494490174374324
+Nicheformer,pathology region,0,9,0.2773761885636284
+Nicheformer,pathology region,0,10,0.4857080711634299
+Nicheformer,pathology region,0,11,0.25652518231253024
+Nicheformer,pathology region,0,12,0.36253871721995196
+Nicheformer,pathology region,0,13,0.9830028660372457
+Nicheformer,pathology region,0,14,0.7612033100109308
+Nicheformer,pathology region,0,15,0.3319545404066381
+Nicheformer,pathology region,0,16,0.3418179529855234
+Nicheformer,pathology region,0,17,0.43241426531208565
+Nicheformer,pathology region,0,18,0.19027290971362054
+Nicheformer,pathology region,0,19,0.5623000572412488
+Nicheformer,region composition,0,0,0.8379204143057738
+Nicheformer,region composition,0,1,0.854866800214512
+Nicheformer,region composition,0,2,0.8958081950718223
+Nicheformer,region composition,0,3,0.8553199784373916
+Nicheformer,region composition,0,4,0.8280755241674621
+Nicheformer,region composition,0,5,0.7692629461513624
+Nicheformer,region composition,0,6,0.7944065020997394
+Nicheformer,region composition,0,7,0.6710179829365184
+Nicheformer,region composition,0,8,0.8163190754742535
+Nicheformer,region composition,0,9,0.8478524819239266
+Nicheformer,region composition,0,10,0.7925379384120633
+Nicheformer,region composition,0,11,0.8477331899605814
+Nicheformer,region composition,0,12,0.8134291740442849
+Nicheformer,region composition,0,13,0.7793729303010273
+Nicheformer,region composition,0,14,0.8432611627991159
+Nicheformer,region composition,0,15,0.7796940768683888
+Nicheformer,region composition,0,16,0.7999248832292815
+Nicheformer,region composition,0,17,0.8079898323093208
+Nicheformer,region composition,0,18,0.7530025041549413
+Nicheformer,region composition,0,19,0.7366985339733457
+Nicheformer,breast niche,0,0,0.7818620823993556
+Nicheformer,breast niche,0,1,0.5861144446735986
+Nicheformer,breast niche,0,2,0.7347472046669908
+Nicheformer,breast niche,0,3,0.3144818899711637
+UCE-4L,cell type,0,0,0.492614991530453
+UCE-4L,cell type,0,1,0.6138998419185494
+UCE-4L,cell type,0,2,0.7386062365688488
+UCE-4L,cell type,0,3,0.6154708347708806
+UCE-4L,cell type,0,4,0.7208300132932247
+UCE-4L,cell type,0,5,0.7839745716480359
+UCE-4L,cell type,0,6,0.6997790860251903
+UCE-4L,cell type,0,7,0.6767420445014287
+UCE-4L,cell type,0,8,0.7397357486672321
+UCE-4L,cell type,0,9,0.8097571857174728
+UCE-4L,cell type,0,10,0.6309474635553746
+UCE-4L,cell type,0,11,0.8661043799934379
+UCE-4L,cell type,0,12,0.616566832793345
+UCE-4L,cell type,0,13,0.600335084517133
+UCE-4L,cell type,0,14,0.6927348506905481
+UCE-4L,cell type,0,15,0.5956286806901816
+UCE-4L,cell type,0,16,0.7638897817404416
+UCE-4L,cell type,0,17,0.8001587206064936
+UCE-4L,cell type,0,18,0.6417134786259627
+UCE-4L,cell type,0,19,0.8596208233947135
+UCE-4L,cell type,1,0,0.7785654740592755
+UCE-4L,cell type,1,1,0.7827459489664866
+UCE-4L,cell type,1,2,0.7577972716085313
+UCE-4L,cell type,1,3,0.6191909281326486
+UCE-4L,cell type,1,4,0.507920093659326
+UCE-4L,cell type,1,5,0.7214175156089707
+UCE-4L,cell type,1,6,0.8226875488494886
+UCE-4L,cell type,1,7,0.7048047210624754
+UCE-4L,cell type,1,8,0.6580770141256087
+UCE-4L,cell type,1,9,0.6737240066669403
+UCE-4L,cell type,1,10,0.6617818848072341
+UCE-4L,cell type,1,11,0.7354883470453184
+UCE-4L,cell type,1,12,0.4657303558880386
+UCE-4L,cell type,1,13,0.7918013475392008
+UCE-4L,cell type,1,14,0.6578960174834584
+UCE-4L,cell type,1,15,0.6943695205476771
+UCE-4L,cell type,1,16,0.6211252531276902
+UCE-4L,cell type,1,17,0.6696600279978786
+UCE-4L,cell type,1,18,0.7721625824794174
+UCE-4L,cell type,1,19,0.5982787593568979
+UCE-4L,gene imputation,0,0,0.61543311427067
+UCE-4L,gene imputation,0,1,0.6856548022434903
+UCE-4L,gene imputation,0,2,0.6715951765048472
+UCE-4L,gene imputation,0,3,0.7953466502543179
+UCE-4L,gene imputation,0,4,0.7542621808529913
+UCE-4L,pathology region,0,0,0.40168941809519126
+UCE-4L,pathology region,0,1,0.48927248391728045
+UCE-4L,pathology region,0,2,0.3550334073574249
+UCE-4L,pathology region,0,3,0.3338203007107537
+UCE-4L,pathology region,0,4,0.2226468966457397
+UCE-4L,pathology region,0,5,0.28121700540527816
+UCE-4L,pathology region,0,6,0.14191914429766136
+UCE-4L,pathology region,0,7,0.33373511608719336
+UCE-4L,pathology region,0,8,0.396217908345841
+UCE-4L,pathology region,0,9,0.28981569889793296
+UCE-4L,pathology region,0,10,0.46932157158639737
+UCE-4L,pathology region,0,11,0.24642847966931417
+UCE-4L,pathology region,0,12,0.36482050239926206
+UCE-4L,pathology region,0,13,0.9747198906391731
+UCE-4L,pathology region,0,14,0.7472117846385192
+UCE-4L,pathology region,0,15,0.30969684419303417
+UCE-4L,pathology region,0,16,0.3442288994290356
+UCE-4L,pathology region,0,17,0.422552995316208
+UCE-4L,pathology region,0,18,0.17842285417501494
+UCE-4L,pathology region,0,19,0.5331263466574746
+UCE-4L,region composition,0,0,0.8020927443825587
+UCE-4L,region composition,0,1,0.8487228931748186
+UCE-4L,region composition,0,2,0.8937189140769181
+UCE-4L,region composition,0,3,0.8496801586658824
+UCE-4L,region composition,0,4,0.8063881264941712
+UCE-4L,region composition,0,5,0.7840018599383948
+UCE-4L,region composition,0,6,0.792217098667622
+UCE-4L,region composition,0,7,0.6880791306506547
+UCE-4L,region composition,0,8,0.8185005074572361
+UCE-4L,region composition,0,9,0.8689416983424892
+UCE-4L,region composition,0,10,0.801206631163609
+UCE-4L,region composition,0,11,0.8515920691441076
+UCE-4L,region composition,0,12,0.778410506761286
+UCE-4L,region composition,0,13,0.7550310053752325
+UCE-4L,region composition,0,14,0.8166897997917438
+UCE-4L,region composition,0,15,0.7858669348028795
+UCE-4L,region composition,0,16,0.8105876790012286
+UCE-4L,region composition,0,17,0.8026204371725435
+UCE-4L,region composition,0,18,0.7411246914030899
+UCE-4L,region composition,0,19,0.7069888741561835
+UCE-4L,breast niche,0,0,0.7381853651161912
+UCE-4L,breast niche,0,1,0.5367318890121269
+UCE-4L,breast niche,0,2,0.6805217954950575
+UCE-4L,breast niche,0,3,0.31573824575880355
+TERRA-96,cell type,0,0,0.5358620589567624
+TERRA-96,cell type,0,1,0.45747103421356466
+TERRA-96,cell type,0,2,0.7396114787107839
+TERRA-96,cell type,0,3,0.6400530324194896
+TERRA-96,cell type,0,4,0.82319440534655
+TERRA-96,cell type,0,5,0.7851662796857277
+TERRA-96,cell type,0,6,0.643211655933036
+TERRA-96,cell type,0,7,0.6480964796268643
+TERRA-96,cell type,0,8,0.6658009853011898
+TERRA-96,cell type,0,9,0.8148791682382338
+TERRA-96,cell type,0,10,0.7832730619029774
+TERRA-96,cell type,0,11,0.8662994699882537
+TERRA-96,cell type,0,12,0.472458653299284
+TERRA-96,cell type,0,13,0.5755406482678099
+TERRA-96,cell type,0,14,0.692021753174708
+TERRA-96,cell type,0,15,0.5973281169023235
+TERRA-96,cell type,0,16,0.7320400876221301
+TERRA-96,cell type,0,17,0.8102550129474434
+TERRA-96,cell type,0,18,0.5543388514506019
+TERRA-96,cell type,0,19,0.8528602692176626
+TERRA-96,cell type,1,0,0.7492487042661512
+TERRA-96,cell type,1,1,0.7821087085147771
+TERRA-96,cell type,1,2,0.7403131834062626
+TERRA-96,cell type,1,3,0.4944727341630843
+TERRA-96,cell type,1,4,0.5815421201408891
+TERRA-96,cell type,1,5,0.7157674849057957
+TERRA-96,cell type,1,6,0.8189681980466482
+TERRA-96,cell type,1,7,0.6552943997451596
+TERRA-96,cell type,1,8,0.6261482192614861
+TERRA-96,cell type,1,9,0.6983922802734192
+TERRA-96,cell type,1,10,0.6431849531522836
+TERRA-96,cell type,1,11,0.794879844251697
+TERRA-96,cell type,1,12,0.600142073764334
+TERRA-96,cell type,1,13,0.7973629061504254
+TERRA-96,cell type,1,14,0.5740781459945173
+TERRA-96,cell type,1,15,0.5227302444665315
+TERRA-96,cell type,1,16,0.6276809209764872
+TERRA-96,cell type,1,17,0.5892096100889636
+TERRA-96,cell type,1,18,0.7400734057284719
+TERRA-96,cell type,1,19,0.7112563595385456
+TERRA-96,gene imputation,0,0,0.5540415605487151
+TERRA-96,gene imputation,0,1,0.6143260510479931
+TERRA-96,gene imputation,0,2,0.6320908374375622
+TERRA-96,gene imputation,0,3,0.7805870566160521
+TERRA-96,gene imputation,0,4,0.6818703527257989
+TERRA-96,pathology region,0,0,0.4862229118089505
+TERRA-96,pathology region,0,1,0.5968646720300871
+TERRA-96,pathology region,0,2,0.19407328568469562
+TERRA-96,pathology region,0,3,0.32114820438155967
+TERRA-96,pathology region,0,4,0.2841360875348244
+TERRA-96,pathology region,0,5,0.35895513698132925
+TERRA-96,pathology region,0,6,0.12977314882078128
+TERRA-96,pathology region,0,7,0.43511125398200184
+TERRA-96,pathology region,0,8,0.511595356188347
+TERRA-96,pathology region,0,9,0.2819340943568654
+TERRA-96,pathology region,0,10,0.542195034523422
+TERRA-96,pathology region,0,11,0.2728702730162012
+TERRA-96,pathology region,0,12,0.3260840493216148
+TERRA-96,pathology region,0,13,0.9648622981956315
+TERRA-96,pathology region,0,14,0.8250597040709043
+TERRA-96,pathology region,0,15,0.27793835443120374
+TERRA-96,pathology region,0,16,0.28490622508404656
+TERRA-96,pathology region,0,17,0.5603799214764793
+TERRA-96,pathology region,0,18,0.31516783858943914
+TERRA-96,pathology region,0,19,0.6594142677623748
+TERRA-96,region composition,0,0,0.8544801073526824
+TERRA-96,region composition,0,1,0.8391141005726537
+TERRA-96,region composition,0,2,0.8773177521980685
+TERRA-96,region composition,0,3,0.8642987092489637
+TERRA-96,region composition,0,4,0.8015635542313527
+TERRA-96,region composition,0,5,0.7566157168394319
+TERRA-96,region composition,0,6,0.7951549184420723
+TERRA-96,region composition,0,7,0.6165529705253437
+TERRA-96,region composition,0,8,0.8225955054902112
+TERRA-96,region composition,0,9,0.8588095209882164
+TERRA-96,region composition,0,10,0.7994118514956119
+TERRA-96,region composition,0,11,0.823813782664634
+TERRA-96,region composition,0,12,0.8418738203065085
+TERRA-96,region composition,0,13,0.8101980233508325
+TERRA-96,region composition,0,14,0.8213795452498074
+TERRA-96,region composition,0,15,0.7805644579908025
+TERRA-96,region composition,0,16,0.800630413825588
+TERRA-96,region composition,0,17,0.8103054003053058
+TERRA-96,region composition,0,18,0.7709717124660148
+TERRA-96,region composition,0,19,0.7016409639902147
+TERRA-96,breast niche,0,0,0.857985980887257
+TERRA-96,breast niche,0,1,0.7339189216254649
+TERRA-96,breast niche,0,2,0.7240317614649165
+TERRA-96,breast niche,0,3,0.2019891945968205
+TERRA-112,cell type,0,0,0.5207172582816
+TERRA-112,cell type,0,1,0.5993260944598137
+TERRA-112,cell type,0,2,0.7300591770312076
+TERRA-112,cell type,0,3,0.6224061519526306
+TERRA-112,cell type,0,4,0.7072578116869828
+TERRA-112,cell type,0,5,0.7738184829764035
+TERRA-112,cell type,0,6,0.6084292510974881
+TERRA-112,cell type,0,7,0.7472989433096969
+TERRA-112,cell type,0,8,0.6546109622142914
+TERRA-112,cell type,0,9,0.8012448980773189
+TERRA-112,cell type,0,10,0.6377305288478001
+TERRA-112,cell type,0,11,0.8573569297957088
+TERRA-112,cell type,0,12,0.5984720073755844
+TERRA-112,cell type,0,13,0.5110802005549838
+TERRA-112,cell type,0,14,0.6514146520913534
+TERRA-112,cell type,0,15,0.5940064488961572
+TERRA-112,cell type,0,16,0.737458539610723
+TERRA-112,cell type,0,17,0.7987812105298905
+TERRA-112,cell type,0,18,0.5695559699789775
+TERRA-112,cell type,0,19,0.8466511212978447
+TERRA-112,cell type,1,0,0.7485953774041327
+TERRA-112,cell type,1,1,0.7694193272978788
+TERRA-112,cell type,1,2,0.7287938173038236
+TERRA-112,cell type,1,3,0.4662870190930906
+TERRA-112,cell type,1,4,0.5589538407198477
+TERRA-112,cell type,1,5,0.7130881215456725
+TERRA-112,cell type,1,6,0.8029684364428534
+TERRA-112,cell type,1,7,0.6884461608033544
+TERRA-112,cell type,1,8,0.6711251369600979
+TERRA-112,cell type,1,9,0.6596009808121698
+TERRA-112,cell type,1,10,0.7343183080190229
+TERRA-112,cell type,1,11,0.7478596184243531
+TERRA-112,cell type,1,12,0.4704064769756344
+TERRA-112,cell type,1,13,0.794284616035469
+TERRA-112,cell type,1,14,0.590974862402907
+TERRA-112,cell type,1,15,0.6827795263874501
+TERRA-112,cell type,1,16,0.5104092244721549
+TERRA-112,cell type,1,17,0.5716329486356612
+TERRA-112,cell type,1,18,0.772973940245831
+TERRA-112,cell type,1,19,0.5698835240706163
+TERRA-112,gene imputation,0,0,0.52790201395193
+TERRA-112,gene imputation,0,1,0.5711200196639222
+TERRA-112,gene imputation,0,2,0.6060253307540427
+TERRA-112,gene imputation,0,3,0.7206063673100559
+TERRA-112,gene imputation,0,4,0.6785776948062822
+TERRA-112,pathology region,0,0,0.5323110555253326
+TERRA-112,pathology region,0,1,0.5894276214344593
+TERRA-112,pathology region,0,2,0.21618672290093913
+TERRA-112,pathology region,0,3,0.39667353488567025
+TERRA-112,pathology region,0,4,0.20248052892435572
+TERRA-112,pathology region,0,5,0.3539709984688382
+TERRA-112,pathology region,0,6,0.1795549098892356
+TERRA-112,pathology region,0,7,0.5463271426850941
+TERRA-112,pathology region,0,8,0.46268671153341184
+TERRA-112,pathology region,0,9,0.29260123064913696
+TERRA-112,pathology region,0,10,0.5749645770850044
+TERRA-112,pathology region,0,11,0.33410456143444045
+TERRA-112,pathology region,0,12,0.3074384769841408
+TERRA-112,pathology region,0,13,0.982905982905983
+TERRA-112,pathology region,0,14,0.8357319018183383
+TERRA-112,pathology region,0,15,0.3711107383381658
+TERRA-112,pathology region,0,16,0.3264758913490628
+TERRA-112,pathology region,0,17,0.5187864972821098
+TERRA-112,pathology region,0,18,0.33087017476387365
+TERRA-112,pathology region,0,19,0.6216227135212207
+TERRA-112,region composition,0,0,0.8621382543614224
+TERRA-112,region composition,0,1,0.862552032847535
+TERRA-112,region composition,0,2,0.8966071543928967
+TERRA-112,region composition,0,3,0.8710064488515483
+TERRA-112,region composition,0,4,0.8244803026264121
+TERRA-112,region composition,0,5,0.7731068013633919
+TERRA-112,region composition,0,6,0.8162804269534432
+TERRA-112,region composition,0,7,0.7178884923621758
+TERRA-112,region composition,0,8,0.8386149996243081
+TERRA-112,region composition,0,9,0.8704373234493206
+TERRA-112,region composition,0,10,0.8214401166510847
+TERRA-112,region composition,0,11,0.8430432997390844
+TERRA-112,region composition,0,12,0.8509409905148022
+TERRA-112,region composition,0,13,0.8337090744020884
+TERRA-112,region composition,0,14,0.8337252717908784
+TERRA-112,region composition,0,15,0.814711250166439
+TERRA-112,region composition,0,16,0.8340399823530009
+TERRA-112,region composition,0,17,0.8389916541187005
+TERRA-112,region composition,0,18,0.7844152396050533
+TERRA-112,region composition,0,19,0.7048934692040786
+TERRA-112,breast niche,0,0,0.8506638872656334
+TERRA-112,breast niche,0,1,0.6988188091955442
+TERRA-112,breast niche,0,2,0.7067128504294279
+TERRA-112,breast niche,0,3,0.3210918294658975
+Novae,cell type,0,0,0.24529205707357438
+Novae,cell type,0,1,0.09545209147570238
+Novae,cell type,0,2,0.40258296068375854
+Novae,cell type,0,3,0.2845635251161626
+Novae,cell type,0,4,0.33680982432852996
+Novae,cell type,0,5,0.44402871435485297
+Novae,cell type,0,6,0.33872383170300724
+Novae,cell type,0,7,0.3982581996864974
+Novae,cell type,0,8,0.4579500661059564
+Novae,cell type,0,9,0.434536194951312
+Novae,cell type,0,10,0.4375627646923476
+Novae,cell type,0,11,0.49736401626460985
+Novae,cell type,0,12,0.44164441353071116
+Novae,cell type,0,13,0.35259407549570376
+Novae,cell type,0,14,0.27671044390883176
+Novae,cell type,0,15,0.28526123098695483
+Novae,cell type,0,16,0.37416896413120543
+Novae,cell type,0,17,0.4344815559132858
+Novae,cell type,0,18,0.35542623658537575
+Novae,cell type,0,19,0.45958306719793224
+Novae,cell type,1,0,0.3432436853285714
+Novae,cell type,1,1,0.3962933343839217
+Novae,cell type,1,2,0.4277083286891313
+Novae,cell type,1,3,0.3305856387671924
+Novae,cell type,1,4,0.28477270584457054
+Novae,cell type,1,5,0.3714392879136183
+Novae,cell type,1,6,0.44835451901531337
+Novae,cell type,1,7,0.4367017475146218
+Novae,cell type,1,8,0.3357395454981136
+Novae,cell type,1,9,0.2808916157953066
+Novae,cell type,1,10,0.3986090603729667
+Novae,cell type,1,11,0.4200586507863015
+Novae,cell type,1,12,0.2630782075042428
+Novae,cell type,1,13,0.4611477418240734
+Novae,cell type,1,14,0.33628351181142335
+Novae,cell type,1,15,0.2719189432602111
+Novae,cell type,1,16,0.44493425685479754
+Novae,cell type,1,17,0.3600777389757697
+Novae,cell type,1,18,0.45700939600979473
+Novae,cell type,1,19,0.24769896627542645
+Novae,gene imputation,0,0,0.511660394101903
+Novae,gene imputation,0,1,0.591376092642979
+Novae,gene imputation,0,2,0.6106727206225186
+Novae,gene imputation,0,3,0.7109115702396759
+Novae,gene imputation,0,4,0.726021782355453
+Novae,pathology region,0,0,0.3117596553727409
+Novae,pathology region,0,1,0.4109956470148177
+Novae,pathology region,0,2,0.14786728780183556
+Novae,pathology region,0,3,0.3042576852316258
+Novae,pathology region,0,4,0.306189709384727
+Novae,pathology region,0,5,0.340685663483596
+Novae,pathology region,0,6,0.13101001966193787
+Novae,pathology region,0,7,0.26899446770954183
+Novae,pathology region,0,8,0.24543326457622552
+Novae,pathology region,0,9,0.27632552327695753
+Novae,pathology region,0,10,0.5221957362538329
+Novae,pathology region,0,11,0.3599746257252252
+Novae,pathology region,0,12,0.2879952459466422
+Novae,pathology region,0,13,0.9693125343349559
+Novae,pathology region,0,14,0.8213585048574791
+Novae,pathology region,0,15,0.056732301614659836
+Novae,pathology region,0,16,0.38341321865800476
+Novae,pathology region,0,17,0.21592470870139677
+Novae,pathology region,0,18,0.11275555765858102
+Novae,pathology region,0,19,0.46985589037342623
+Novae,region composition,0,0,0.8867981184093402
+Novae,region composition,0,1,0.8511010843917433
+Novae,region composition,0,2,0.9126703701481502
+Novae,region composition,0,3,0.840744603295786
+Novae,region composition,0,4,0.8866873225316331
+Novae,region composition,0,5,0.8112067414268802
+Novae,region composition,0,6,0.8343028383197737
+Novae,region composition,0,7,0.8330527263721503
+Novae,region composition,0,8,0.8417936194985641
+Novae,region composition,0,9,0.8816301109893242
+Novae,region composition,0,10,0.8186291704624603
+Novae,region composition,0,11,0.8956753309016191
+Novae,region composition,0,12,0.8583158162373259
+Novae,region composition,0,13,0.8663167289564964
+Novae,region composition,0,14,0.8999014240478077
+Novae,region composition,0,15,0.7157255997736097
+Novae,region composition,0,16,0.8404820510192833
+Novae,region composition,0,17,0.8716984526205414
+Novae,region composition,0,18,0.9056399666038413
+Novae,region composition,0,19,0.8824344416097384
+Novae,breast niche,0,0,0.9012760241773004
+Novae,breast niche,0,1,0.8252821709530235
+Novae,breast niche,0,2,0.7621941338518878
+Novae,breast niche,0,3,0.6031930871757456
+SToFM,cell type,0,0,0.5069004696427241
+SToFM,cell type,0,1,0.6061850500035518
+SToFM,cell type,0,2,0.717689144178688
+SToFM,cell type,0,3,0.5674085741392622
+SToFM,cell type,0,4,0.693601832831991
+SToFM,cell type,0,5,0.7570808537271678
+SToFM,cell type,0,6,0.630391344883613
+SToFM,cell type,0,7,0.7291574671169814
+SToFM,cell type,0,8,0.7321566585317981
+SToFM,cell type,0,9,0.7919883315848008
+SToFM,cell type,0,10,0.5805092217476915
+SToFM,cell type,0,11,0.8407987262613479
+SToFM,cell type,0,12,0.5535069777594543
+SToFM,cell type,0,13,0.5358848748254551
+SToFM,cell type,0,14,0.5790331021727604
+SToFM,cell type,0,15,0.6125202602633641
+SToFM,cell type,0,16,0.623108710402886
+SToFM,cell type,0,17,0.7728123573618667
+SToFM,cell type,0,18,0.6483726103972706
+SToFM,cell type,0,19,0.8292612172045879
+SToFM,cell type,1,0,0.6319047201979583
+SToFM,cell type,1,1,0.7517586883121536
+SToFM,cell type,1,2,0.7216509509393884
+SToFM,cell type,1,3,0.6076254079006027
+SToFM,cell type,1,4,0.39496101351849616
+SToFM,cell type,1,5,0.7042285349675385
+SToFM,cell type,1,6,0.7917629139793734
+SToFM,cell type,1,7,0.6255053956797081
+SToFM,cell type,1,8,0.6641222160020138
+SToFM,cell type,1,9,0.5810902999913364
+SToFM,cell type,1,10,0.7069076954977191
+SToFM,cell type,1,11,0.7853340942870753
+SToFM,cell type,1,12,0.42812804591570064
+SToFM,cell type,1,13,0.791334034262077
+SToFM,cell type,1,14,0.580686780036837
+SToFM,cell type,1,15,0.6555900743844129
+SToFM,cell type,1,16,0.596528070776261
+SToFM,cell type,1,17,0.6010525300072008
+SToFM,cell type,1,18,0.7318689877619899
+SToFM,cell type,1,19,0.5943597804921504
+SToFM,gene imputation,0,0,0.5155689727070908
+SToFM,gene imputation,0,1,0.6583893197933455
+SToFM,gene imputation,0,2,0.621415874433032
+SToFM,gene imputation,0,3,0.7348900237142054
+SToFM,gene imputation,0,4,0.7090381861714382
+SToFM,pathology region,0,0,0.38972322000632015
+SToFM,pathology region,0,1,0.3757437031226119
+SToFM,pathology region,0,2,0.3040640117628412
+SToFM,pathology region,0,3,0.34643234651857346
+SToFM,pathology region,0,4,0.14013002082412937
+SToFM,pathology region,0,5,0.3150675413136321
+SToFM,pathology region,0,6,0.08968995144086768
+SToFM,pathology region,0,7,0.18651817847309338
+SToFM,pathology region,0,8,0.3012868048757333
+SToFM,pathology region,0,9,0.0800796207315869
+SToFM,pathology region,0,10,0.4163773007890165
+SToFM,pathology region,0,11,0.3462220713492971
+SToFM,pathology region,0,12,0.3165467504743076
+SToFM,pathology region,0,13,0.9905033238366571
+SToFM,pathology region,0,14,0.7370244155306604
+SToFM,pathology region,0,15,0.24619811104266412
+SToFM,pathology region,0,16,0.24303336179038015
+SToFM,pathology region,0,17,0.32105624488457346
+SToFM,pathology region,0,18,0.22674152578433313
+SToFM,pathology region,0,19,0.5898990196801328
+SToFM,region composition,0,0,0.8453479585012559
+SToFM,region composition,0,1,0.8261080710817724
+SToFM,region composition,0,2,0.872315190981642
+SToFM,region composition,0,3,0.8232331316503471
+SToFM,region composition,0,4,0.7849035997050348
+SToFM,region composition,0,5,0.7599610875027601
+SToFM,region composition,0,6,0.7851511430927985
+SToFM,region composition,0,7,0.6609514741740763
+SToFM,region composition,0,8,0.7735277695333966
+SToFM,region composition,0,9,0.823994367225923
+SToFM,region composition,0,10,0.7766080182088636
+SToFM,region composition,0,11,0.8198895813119806
+SToFM,region composition,0,12,0.8291110997151447
+SToFM,region composition,0,13,0.8127968659117712
+SToFM,region composition,0,14,0.8321155196233084
+SToFM,region composition,0,15,0.7432037048604969
+SToFM,region composition,0,16,0.7908439105046954
+SToFM,region composition,0,17,0.8102974402888797
+SToFM,region composition,0,18,0.7857047512988756
+SToFM,region composition,0,19,0.7778098983928238
+SToFM,breast niche,0,0,0.6524236900328236
+SToFM,breast niche,0,1,0.4313947426967916
+SToFM,breast niche,0,2,0.7408847836655323
+SToFM,breast niche,0,3,0.3367782226707437
+AnyGraph,cell type,0,0,0.3133444915477777
+AnyGraph,cell type,0,1,0.12766953590606347
+AnyGraph,cell type,0,2,0.4903583591924119
+AnyGraph,cell type,0,3,0.3803713918632383
+AnyGraph,cell type,0,4,0.3369752150344742
+AnyGraph,cell type,0,5,0.593282479208137
+AnyGraph,cell type,0,6,0.38656553101638574
+AnyGraph,cell type,0,7,0.45771659227256983
+AnyGraph,cell type,0,8,0.47785161762741374
+AnyGraph,cell type,0,9,0.47096657309525414
+AnyGraph,cell type,0,10,0.3737250294715442
+AnyGraph,cell type,0,11,0.5914969819648329
+AnyGraph,cell type,0,12,0.4051596593248938
+AnyGraph,cell type,0,13,0.274532965752838
+AnyGraph,cell type,0,14,0.32160763394589514
+AnyGraph,cell type,0,15,0.29815804874055646
+AnyGraph,cell type,0,16,0.4377557530997637
+AnyGraph,cell type,0,17,0.5359088366039262
+AnyGraph,cell type,0,18,0.23730948230479618
+AnyGraph,cell type,0,19,0.5616419732680229
+AnyGraph,cell type,1,0,0.3837028088686479
+AnyGraph,cell type,1,1,0.49198149481740544
+AnyGraph,cell type,1,2,0.46219743236404404
+AnyGraph,cell type,1,3,0.2887073005753298
+AnyGraph,cell type,1,4,0.4931523991483518
+AnyGraph,cell type,1,5,0.47425834342715584
+AnyGraph,cell type,1,6,0.5029268623991877
+AnyGraph,cell type,1,7,0.45719767396880523
+AnyGraph,cell type,1,8,0.36221575072322265
+AnyGraph,cell type,1,9,0.35926220493524513
+AnyGraph,cell type,1,10,0.45377219186370216
+AnyGraph,cell type,1,11,0.39351267951460595
+AnyGraph,cell type,1,12,0.24065540046785283
+AnyGraph,cell type,1,13,0.4819489780933672
+AnyGraph,cell type,1,14,0.29290095696923374
+AnyGraph,cell type,1,15,0.2865667083349592
+AnyGraph,cell type,1,16,0.3467268060041036
+AnyGraph,cell type,1,17,0.32848853425134933
+AnyGraph,cell type,1,18,0.4390867192329502
+AnyGraph,cell type,1,19,0.2802161351991472
+AnyGraph,gene imputation,0,0,0.4809264648169143
+AnyGraph,gene imputation,0,1,0.5545809086054837
+AnyGraph,gene imputation,0,2,0.5905653350266545
+AnyGraph,gene imputation,0,3,0.7152683966727803
+AnyGraph,gene imputation,0,4,0.6882835085891786
+AnyGraph,pathology region,0,0,0.3704906800283934
+AnyGraph,pathology region,0,1,0.509414725909252
+AnyGraph,pathology region,0,2,0.38304809305957854
+AnyGraph,pathology region,0,3,0.1920166568456011
+AnyGraph,pathology region,0,4,0.15760255300098225
+AnyGraph,pathology region,0,5,0.29164849489938344
+AnyGraph,pathology region,0,6,0.11572413863247506
+AnyGraph,pathology region,0,7,0.3893355891771581
+AnyGraph,pathology region,0,8,0.40959662803125524
+AnyGraph,pathology region,0,9,0.2754530281318995
+AnyGraph,pathology region,0,10,0.2884639962991192
+AnyGraph,pathology region,0,11,0.20904203185857548
+AnyGraph,pathology region,0,12,0.34778990277795757
+AnyGraph,pathology region,0,13,0.9741215574548908
+AnyGraph,pathology region,0,14,0.7357626102446618
+AnyGraph,pathology region,0,15,0.2601945458526019
+AnyGraph,pathology region,0,16,0.23835009440625995
+AnyGraph,pathology region,0,17,0.40730770885211665
+AnyGraph,pathology region,0,18,0.2335700427598654
+AnyGraph,pathology region,0,19,0.5748489159872499
+AnyGraph,region composition,0,0,0.8185077160934365
+AnyGraph,region composition,0,1,0.792538064484853
+AnyGraph,region composition,0,2,0.8707222750552215
+AnyGraph,region composition,0,3,0.7991109254627365
+AnyGraph,region composition,0,4,0.7755701973519651
+AnyGraph,region composition,0,5,0.7622877074261826
+AnyGraph,region composition,0,6,0.7125949586328626
+AnyGraph,region composition,0,7,0.6460886369166406
+AnyGraph,region composition,0,8,0.7692504100289369
+AnyGraph,region composition,0,9,0.7792033665824015
+AnyGraph,region composition,0,10,0.7500758430287616
+AnyGraph,region composition,0,11,0.7633523551252378
+AnyGraph,region composition,0,12,0.7908941747582654
+AnyGraph,region composition,0,13,0.7844477843727393
+AnyGraph,region composition,0,14,0.7936475914505126
+AnyGraph,region composition,0,15,0.7361926976199699
+AnyGraph,region composition,0,16,0.7198683979030781
+AnyGraph,region composition,0,17,0.7361220294126047
+AnyGraph,region composition,0,18,0.7391821814147176
+AnyGraph,region composition,0,19,0.6034676915598943
+AnyGraph,breast niche,0,0,0.7920304454891426
+AnyGraph,breast niche,0,1,0.6370968396744999
+AnyGraph,breast niche,0,2,0.700615783503484
+AnyGraph,breast niche,0,3,0.39631785801427283
+scVI,cell type,0,0,0.4849947229552343
+scVI,cell type,0,1,0.5038671750696723
+scVI,cell type,0,2,0.7015950648599124
+scVI,cell type,0,3,0.6414934016673404
+scVI,cell type,0,4,0.7665668635253682
+scVI,cell type,0,5,0.7532807350066051
+scVI,cell type,0,6,0.6595094589979223
+scVI,cell type,0,7,0.7342477050103913
+scVI,cell type,0,8,0.7643360987385689
+scVI,cell type,0,9,0.7673805534966656
+scVI,cell type,0,10,0.7445358894701949
+scVI,cell type,0,11,0.8375532284756485
+scVI,cell type,0,12,0.532745632404427
+scVI,cell type,0,13,0.6387978755552421
+scVI,cell type,0,14,0.6501818625021998
+scVI,cell type,0,15,0.6076133136311904
+scVI,cell type,0,16,0.6608686499121741
+scVI,cell type,0,17,0.727819212857328
+scVI,cell type,0,18,0.6832650027681461
+scVI,cell type,0,19,0.8153839600190734
+scVI,cell type,1,0,0.6585679189788151
+scVI,cell type,1,1,0.7483469287702591
+scVI,cell type,1,2,0.7439052618960186
+scVI,cell type,1,3,0.6928081681861037
+scVI,cell type,1,4,0.501751793724058
+scVI,cell type,1,5,0.6794983768188021
+scVI,cell type,1,6,0.7886450788469491
+scVI,cell type,1,7,0.6669326012500454
+scVI,cell type,1,8,0.6093991438796981
+scVI,cell type,1,9,0.6594815337377731
+scVI,cell type,1,10,0.7312791738266333
+scVI,cell type,1,11,0.7997006483789422
+scVI,cell type,1,12,0.6013307503275295
+scVI,cell type,1,13,0.7646489566150138
+scVI,cell type,1,14,0.6246476515213181
+scVI,cell type,1,15,0.5781590593344977
+scVI,cell type,1,16,0.6529405876844282
+scVI,cell type,1,17,0.6689982295139943
+scVI,cell type,1,18,0.7342806537623563
+scVI,cell type,1,19,0.5961810637417316
+scVI,gene imputation,0,0,0.31805085076460465
+scVI,gene imputation,0,1,0.4866912839108077
+scVI,gene imputation,0,2,0.5213853712205077
+scVI,gene imputation,0,3,0.5884481233497376
+scVI,gene imputation,0,4,0.6020973892392
+scVI,pathology region,0,0,0.4377259371778574
+scVI,pathology region,0,1,0.5199196977325043
+scVI,pathology region,0,2,0.4218546468399283
+scVI,pathology region,0,3,0.39086429795798355
+scVI,pathology region,0,4,0.16770961696067543
+scVI,pathology region,0,5,0.34887277496307717
+scVI,pathology region,0,6,0.18603745498688173
+scVI,pathology region,0,7,0.444909789566073
+scVI,pathology region,0,8,0.4876039401838517
+scVI,pathology region,0,9,0.33240507906935074
+scVI,pathology region,0,10,0.4701976913041313
+scVI,pathology region,0,11,0.31678339830750524
+scVI,pathology region,0,12,0.44348698818072835
+scVI,pathology region,0,13,0.9848053181386515
+scVI,pathology region,0,14,0.7719328113507863
+scVI,pathology region,0,15,0.32109648497189064
+scVI,pathology region,0,16,0.42549032522674485
+scVI,pathology region,0,17,0.574924499224161
+scVI,pathology region,0,18,0.17655909962636082
+scVI,pathology region,0,19,0.6248341277667248
+scVI,region composition,0,0,0.8337562342837884
+scVI,region composition,0,1,0.7546173763922696
+scVI,region composition,0,2,0.8518960974888118
+scVI,region composition,0,3,0.8039943816498614
+scVI,region composition,0,4,0.7764469326030495
+scVI,region composition,0,5,0.778845423154328
+scVI,region composition,0,6,0.7389695353126203
+scVI,region composition,0,7,0.6602802145719076
+scVI,region composition,0,8,0.7654019455311958
+scVI,region composition,0,9,0.8315129408664438
+scVI,region composition,0,10,0.7636995243435215
+scVI,region composition,0,11,0.8452313011504101
+scVI,region composition,0,12,0.8319920507666873
+scVI,region composition,0,13,0.8521584880638584
+scVI,region composition,0,14,0.8317794796456353
+scVI,region composition,0,15,0.756907399075324
+scVI,region composition,0,16,0.7503964951302109
+scVI,region composition,0,17,0.7799562671080364
+scVI,region composition,0,18,0.8544946567343978
+scVI,region composition,0,19,0.7548661101291266
+scVI,breast niche,0,0,0.7761143043211546
+scVI,breast niche,0,1,0.6742038559619524
+scVI,breast niche,0,2,0.7146329606222656
+scVI,breast niche,0,3,0.4654721197605491
+BANKSY,cell type,0,0,0.5060164450630017
+BANKSY,cell type,0,1,0.477226621393003
+BANKSY,cell type,0,2,0.7366579306736846
+BANKSY,cell type,0,3,0.6230138660931429
+BANKSY,cell type,0,4,0.7193739217015048
+BANKSY,cell type,0,5,0.7800534136499212
+BANKSY,cell type,0,6,0.5457550469803198
+BANKSY,cell type,0,7,0.7532680801819542
+BANKSY,cell type,0,8,0.7325368917708571
+BANKSY,cell type,0,9,0.8206387980174786
+BANKSY,cell type,0,10,0.6987656539744028
+BANKSY,cell type,0,11,0.8624989125917043
+BANKSY,cell type,0,12,0.4829713085873939
+BANKSY,cell type,0,13,0.5791174153974818
+BANKSY,cell type,0,14,0.48165212518192285
+BANKSY,cell type,0,15,0.5573110378272825
+BANKSY,cell type,0,16,0.6937605969821812
+BANKSY,cell type,0,17,0.7847996612541867
+BANKSY,cell type,0,18,0.6672595436032941
+BANKSY,cell type,0,19,0.858830750533639
+BANKSY,cell type,1,0,0.7005400305384176
+BANKSY,cell type,1,1,0.7772254268041893
+BANKSY,cell type,1,2,0.7660671644907623
+BANKSY,cell type,1,3,0.6075122034162002
+BANKSY,cell type,1,4,0.4995930735410979
+BANKSY,cell type,1,5,0.7285294582492767
+BANKSY,cell type,1,6,0.8187150494071878
+BANKSY,cell type,1,7,0.6300867164035373
+BANKSY,cell type,1,8,0.651099771356217
+BANKSY,cell type,1,9,0.46573745964843133
+BANKSY,cell type,1,10,0.7370621684620536
+BANKSY,cell type,1,11,0.6982328957798432
+BANKSY,cell type,1,12,0.4996980226137498
+BANKSY,cell type,1,13,0.7569879060195556
+BANKSY,cell type,1,14,0.6822197037164172
+BANKSY,cell type,1,15,0.579355330902247
+BANKSY,cell type,1,16,0.6034696710177316
+BANKSY,cell type,1,17,0.5457084168083371
+BANKSY,cell type,1,18,0.7630882908952564
+BANKSY,cell type,1,19,0.5191688647742532
+BANKSY,pathology region,0,0,0.36334548281113327
+BANKSY,pathology region,0,1,0.3795285387264289
+BANKSY,pathology region,0,2,0.196753483177629
+BANKSY,pathology region,0,3,0.16906016359282502
+BANKSY,pathology region,0,4,0.3028281334630678
+BANKSY,pathology region,0,5,0.22462321727741733
+BANKSY,pathology region,0,6,0.14637384426938518
+BANKSY,pathology region,0,7,0.3371834742463176
+BANKSY,pathology region,0,8,0.29453471366050865
+BANKSY,pathology region,0,9,0.26149609815178293
+BANKSY,pathology region,0,10,0.5382783357159312
+BANKSY,pathology region,0,11,0.27410704772412675
+BANKSY,pathology region,0,12,0.4696505735130401
+BANKSY,pathology region,0,13,0.9698139843879755
+BANKSY,pathology region,0,14,0.805213285645745
+BANKSY,pathology region,0,15,0.13613694690540654
+BANKSY,pathology region,0,16,0.25923504757805477
+BANKSY,pathology region,0,17,0.38365219337073486
+BANKSY,pathology region,0,18,0.22036564725031552
+BANKSY,pathology region,0,19,0.7240860680005946
+BANKSY,region composition,0,0,0.7914498891524068
+BANKSY,region composition,0,1,0.7241117274354353
+BANKSY,region composition,0,2,0.8249092086719516
+BANKSY,region composition,0,3,0.7241704234001315
+BANKSY,region composition,0,4,0.7639707804732527
+BANKSY,region composition,0,5,0.7424115970799211
+BANKSY,region composition,0,6,0.6870699346056807
+BANKSY,region composition,0,7,0.689093418054636
+BANKSY,region composition,0,8,0.7599957700327499
+BANKSY,region composition,0,9,0.7456500982934794
+BANKSY,region composition,0,10,0.7014946261229088
+BANKSY,region composition,0,11,0.7746105060902305
+BANKSY,region composition,0,12,0.6578670470400569
+BANKSY,region composition,0,13,0.6643640826500045
+BANKSY,region composition,0,14,0.76585314377045
+BANKSY,region composition,0,15,0.6957241380151338
+BANKSY,region composition,0,16,0.7343139535369426
+BANKSY,region composition,0,17,0.8064971890284974
+BANKSY,region composition,0,18,0.7308329397040696
+BANKSY,region composition,0,19,0.7254113707022243
+BANKSY,breast niche,0,0,0.695191868798316
+BANKSY,breast niche,0,1,0.6765766848384166
+BANKSY,breast niche,0,2,0.8149611084103063
+BANKSY,breast niche,0,3,0.5244512802376987
+CellCharter,cell type,0,0,0.14477626639096658
+CellCharter,cell type,0,1,0.09996072681930963
+CellCharter,cell type,0,2,0.16058794630463577
+CellCharter,cell type,0,3,0.2599826300079702
+CellCharter,cell type,0,4,0.22730800446203522
+CellCharter,cell type,0,5,0.17164090116514627
+CellCharter,cell type,0,6,0.08479616124457275
+CellCharter,cell type,0,7,0.2835851815105363
+CellCharter,cell type,0,8,0.13287753381770703
+CellCharter,cell type,0,9,0.15759614856147952
+CellCharter,cell type,0,10,0.20680289512359928
+CellCharter,cell type,0,11,0.22304981062507326
+CellCharter,cell type,0,12,-0.024686091404384564
+CellCharter,cell type,0,13,0.10116075585696443
+CellCharter,cell type,0,14,0.11122317031211015
+CellCharter,cell type,0,15,0.08771377107657614
+CellCharter,cell type,0,16,0.17900616116459958
+CellCharter,cell type,0,17,0.15287151274954403
+CellCharter,cell type,0,18,0.08309887651776897
+CellCharter,cell type,0,19,0.262052478889458
+CellCharter,cell type,1,0,0.1360189339697352
+CellCharter,cell type,1,1,0.2670717943914638
+CellCharter,cell type,1,2,0.3085540636328758
+CellCharter,cell type,1,3,0.11406830346029284
+CellCharter,cell type,1,4,0.035382354730708325
+CellCharter,cell type,1,5,0.08276355790465838
+CellCharter,cell type,1,6,0.18976124916134754
+CellCharter,cell type,1,7,0.14781424193055037
+CellCharter,cell type,1,8,0.012278243048431269
+CellCharter,cell type,1,9,0.10842042642097383
+CellCharter,cell type,1,10,0.16916826049385306
+CellCharter,cell type,1,11,0.18902442512094697
+CellCharter,cell type,1,12,0.17963632685385575
+CellCharter,cell type,1,13,0.1552107521602956
+CellCharter,cell type,1,14,0.15186969779072412
+CellCharter,cell type,1,15,0.1033267072121314
+CellCharter,cell type,1,16,0.15324473122603952
+CellCharter,cell type,1,17,0.1492443739601609
+CellCharter,cell type,1,18,0.21783064177565567
+CellCharter,cell type,1,19,0.12108262521288267
+CellCharter,gene imputation,0,0,0.33899435021631835
+CellCharter,gene imputation,0,1,0.4972006158670301
+CellCharter,gene imputation,0,2,0.5094021083164303
+CellCharter,gene imputation,0,3,0.6211347900809413
+CellCharter,gene imputation,0,4,0.5849883061767097
+CellCharter,pathology region,0,0,0.1351700307405017
+CellCharter,pathology region,0,1,0.2704532594737739
+CellCharter,pathology region,0,2,0.07475328671730663
+CellCharter,pathology region,0,3,0.30798659909968157
+CellCharter,pathology region,0,4,-0.09474584585391788
+CellCharter,pathology region,0,5,0.18383983571731075
+CellCharter,pathology region,0,6,0.053397274362692704
+CellCharter,pathology region,0,7,-0.0006376898705588151
+CellCharter,pathology region,0,8,0.09494667788429682
+CellCharter,pathology region,0,9,0.06767033567561824
+CellCharter,pathology region,0,10,-0.10816258468388568
+CellCharter,pathology region,0,11,0.06648749944394688
+CellCharter,pathology region,0,12,0.39036985675731
+CellCharter,pathology region,0,13,0.8843343170697432
+CellCharter,pathology region,0,14,0.7322442174504015
+CellCharter,pathology region,0,15,0.1123271137950172
+CellCharter,pathology region,0,16,0.0967436370326492
+CellCharter,pathology region,0,17,-0.0006139269824444373
+CellCharter,pathology region,0,18,0.21884388636486207
+CellCharter,pathology region,0,19,0.5450670123867618
+CellCharter,region composition,0,0,0.8649488273646124
+CellCharter,region composition,0,1,0.8310046339232219
+CellCharter,region composition,0,2,0.9253785642716319
+CellCharter,region composition,0,3,0.7940430811966864
+CellCharter,region composition,0,4,0.8663133608854839
+CellCharter,region composition,0,5,0.8182673699165512
+CellCharter,region composition,0,6,0.8043524932391559
+CellCharter,region composition,0,7,0.776184420364426
+CellCharter,region composition,0,8,0.7982808330408743
+CellCharter,region composition,0,9,0.8213111921417008
+CellCharter,region composition,0,10,0.7955341096849403
+CellCharter,region composition,0,11,0.8850918635550561
+CellCharter,region composition,0,12,0.7925103406940819
+CellCharter,region composition,0,13,0.7615703824927591
+CellCharter,region composition,0,14,0.868583843415494
+CellCharter,region composition,0,15,0.7921686609853378
+CellCharter,region composition,0,16,0.7441759858812486
+CellCharter,region composition,0,17,0.8216804688269465
+CellCharter,region composition,0,18,0.8744339189582364
+CellCharter,region composition,0,19,0.8869414975193181
+CellCharter,breast niche,0,0,-0.000223863890754424
+CellCharter,breast niche,0,1,0.07950262345503585
+CellCharter,breast niche,0,2,-0.030465078593420847
+CellCharter,breast niche,0,3,0.05733995070688591
+Raw counts,cell type,0,0,0.5621917501722647
+Raw counts,cell type,0,1,0.6271110749164626
+Raw counts,cell type,0,2,0.7535486455220121
+Raw counts,cell type,0,3,0.6301009230575983
+Raw counts,cell type,0,4,0.713098741147559
+Raw counts,cell type,0,5,0.8018800332757211
+Raw counts,cell type,0,6,0.5943605891172458
+Raw counts,cell type,0,7,0.6563017716895779
+Raw counts,cell type,0,8,0.6826227078969765
+Raw counts,cell type,0,9,0.8374275723282022
+Raw counts,cell type,0,10,0.608916280944002
+Raw counts,cell type,0,11,0.873994944790196
+Raw counts,cell type,0,12,0.5747227116768431
+Raw counts,cell type,0,13,0.6025341693849043
+Raw counts,cell type,0,14,0.7412511523590034
+Raw counts,cell type,0,15,0.6228853054574017
+Raw counts,cell type,0,16,0.7600194272639317
+Raw counts,cell type,0,17,0.8171242711302614
+Raw counts,cell type,0,18,0.6205132563043017
+Raw counts,cell type,0,19,0.8632649914209377
+Raw counts,cell type,1,0,0.7941141082152806
+Raw counts,cell type,1,1,0.8003260045997034
+Raw counts,cell type,1,2,0.7614607834791097
+Raw counts,cell type,1,3,0.5255412919539292
+Raw counts,cell type,1,4,0.5778172215382947
+Raw counts,cell type,1,5,0.7297841161691946
+Raw counts,cell type,1,6,0.8351488758053333
+Raw counts,cell type,1,7,0.7260150022434644
+Raw counts,cell type,1,8,0.6274820868284321
+Raw counts,cell type,1,9,0.7310051069406346
+Raw counts,cell type,1,10,0.6480582226403183
+Raw counts,cell type,1,11,0.7610966839943166
+Raw counts,cell type,1,12,0.4207850207468103
+Raw counts,cell type,1,13,0.8066741868486157
+Raw counts,cell type,1,14,0.6167805083839967
+Raw counts,cell type,1,15,0.7160238783542994
+Raw counts,cell type,1,16,0.6198042256676347
+Raw counts,cell type,1,17,0.6064872433737644
+Raw counts,cell type,1,18,0.7500761668421937
+Raw counts,cell type,1,19,0.566404589014495
+Raw counts,gene imputation,0,0,0.20135949078507184
+Raw counts,gene imputation,0,1,0.208112709672673
+Raw counts,gene imputation,0,2,0.17130165008220932
+Raw counts,gene imputation,0,3,0.26786470121220596
+Raw counts,gene imputation,0,4,0.24412754308061033
+Raw counts,pathology region,0,0,0.4119056902951313
+Raw counts,pathology region,0,1,0.49395621594130884
+Raw counts,pathology region,0,2,0.3629161844260933
+Raw counts,pathology region,0,3,0.33568898475324627
+Raw counts,pathology region,0,4,0.2525662739023524
+Raw counts,pathology region,0,5,0.30463346394057983
+Raw counts,pathology region,0,6,0.14646611318801608
+Raw counts,pathology region,0,7,0.3786301264672464
+Raw counts,pathology region,0,8,0.39619953800596575
+Raw counts,pathology region,0,9,0.2773961938947738
+Raw counts,pathology region,0,10,0.42808746051590285
+Raw counts,pathology region,0,11,0.2784933251920914
+Raw counts,pathology region,0,12,0.3818726149751555
+Raw counts,pathology region,0,13,0.9812440645773979
+Raw counts,pathology region,0,14,0.7656318125186861
+Raw counts,pathology region,0,15,0.3317299435697757
+Raw counts,pathology region,0,16,0.3095119357139639
+Raw counts,pathology region,0,17,0.43683293402293605
+Raw counts,pathology region,0,18,0.18100292719223668
+Raw counts,pathology region,0,19,0.5573692000654352
+Raw counts,region composition,0,0,0.8285319596747106
+Raw counts,region composition,0,1,0.8119675776648858
+Raw counts,region composition,0,2,0.8627200581921327
+Raw counts,region composition,0,3,0.8133370074589091
+Raw counts,region composition,0,4,0.8059697902337047
+Raw counts,region composition,0,5,0.7669707469147365
+Raw counts,region composition,0,6,0.7512048351466566
+Raw counts,region composition,0,7,0.5799997594126373
+Raw counts,region composition,0,8,0.7642716241497841
+Raw counts,region composition,0,9,0.8266279331285432
+Raw counts,region composition,0,10,0.7906944633316403
+Raw counts,region composition,0,11,0.7719666512759978
+Raw counts,region composition,0,12,0.796972711478924
+Raw counts,region composition,0,13,0.7874970632763159
+Raw counts,region composition,0,14,0.8272310365700329
+Raw counts,region composition,0,15,0.7356007012196156
+Raw counts,region composition,0,16,0.7615670374799158
+Raw counts,region composition,0,17,0.7631984518238254
+Raw counts,region composition,0,18,0.744283337564708
+Raw counts,region composition,0,19,0.6250271178428194
+Raw counts,breast niche,0,0,0.8167892103419302
+Raw counts,breast niche,0,1,0.6118204065989922
+Raw counts,breast niche,0,2,0.7143088640414842
+Raw counts,breast niche,0,3,0.3567492882553301
+Counts PCA-64,cell type,0,0,0.5318809738333136
+Counts PCA-64,cell type,0,1,0.6192953522795058
+Counts PCA-64,cell type,0,2,0.7430519284002958
+Counts PCA-64,cell type,0,3,0.6510263501229668
+Counts PCA-64,cell type,0,4,0.7355530869502446
+Counts PCA-64,cell type,0,5,0.7873629890914587
+Counts PCA-64,cell type,0,6,0.5335616574627643
+Counts PCA-64,cell type,0,7,0.7371351132646461
+Counts PCA-64,cell type,0,8,0.6960878754842718
+Counts PCA-64,cell type,0,9,0.8219398973666804
+Counts PCA-64,cell type,0,10,0.5987709066875195
+Counts PCA-64,cell type,0,11,0.8650960162735429
+Counts PCA-64,cell type,0,12,0.5885487180408928
+Counts PCA-64,cell type,0,13,0.5832223207035958
+Counts PCA-64,cell type,0,14,0.717849192772069
+Counts PCA-64,cell type,0,15,0.622301214225786
+Counts PCA-64,cell type,0,16,0.7537228360449976
+Counts PCA-64,cell type,0,17,0.7994942425404994
+Counts PCA-64,cell type,0,18,0.6410416935875188
+Counts PCA-64,cell type,0,19,0.868716265015312
+Counts PCA-64,cell type,1,0,0.7631512882350192
+Counts PCA-64,cell type,1,1,0.7870889113016791
+Counts PCA-64,cell type,1,2,0.7541026156706098
+Counts PCA-64,cell type,1,3,0.5580704844917813
+Counts PCA-64,cell type,1,4,0.5506592638124624
+Counts PCA-64,cell type,1,5,0.7310296168316027
+Counts PCA-64,cell type,1,6,0.8224354381770187
+Counts PCA-64,cell type,1,7,0.7002855742361551
+Counts PCA-64,cell type,1,8,0.6433291438504375
+Counts PCA-64,cell type,1,9,0.714785850244661
+Counts PCA-64,cell type,1,10,0.6834315654578331
+Counts PCA-64,cell type,1,11,0.7667541858450048
+Counts PCA-64,cell type,1,12,0.4405117872911764
+Counts PCA-64,cell type,1,13,0.8076837426827015
+Counts PCA-64,cell type,1,14,0.6604425772097233
+Counts PCA-64,cell type,1,15,0.6789823963999897
+Counts PCA-64,cell type,1,16,0.6135698462979968
+Counts PCA-64,cell type,1,17,0.5360779308457522
+Counts PCA-64,cell type,1,18,0.7641622043044549
+Counts PCA-64,cell type,1,19,0.5675516357512075
+Counts PCA-64,gene imputation,0,0,0.20135949078507184
+Counts PCA-64,gene imputation,0,1,0.208112709672673
+Counts PCA-64,gene imputation,0,2,0.17130165008220932
+Counts PCA-64,gene imputation,0,3,0.26786470121220596
+Counts PCA-64,gene imputation,0,4,0.24412754308061033
+Counts PCA-64,pathology region,0,0,0.4110792290214585
+Counts PCA-64,pathology region,0,1,0.509484728118938
+Counts PCA-64,pathology region,0,2,0.3822125917996086
+Counts PCA-64,pathology region,0,3,0.3379584548737742
+Counts PCA-64,pathology region,0,4,0.19369108170925273
+Counts PCA-64,pathology region,0,5,0.3048731712427359
+Counts PCA-64,pathology region,0,6,0.17985143669417913
+Counts PCA-64,pathology region,0,7,0.4063890469136524
+Counts PCA-64,pathology region,0,8,0.45364220642665104
+Counts PCA-64,pathology region,0,9,0.30263672891606314
+Counts PCA-64,pathology region,0,10,0.417638855182848
+Counts PCA-64,pathology region,0,11,0.2891889151576299
+Counts PCA-64,pathology region,0,12,0.3970311653566562
+Counts PCA-64,pathology region,0,13,0.9826951822467519
+Counts PCA-64,pathology region,0,14,0.7430047334013042
+Counts PCA-64,pathology region,0,15,0.3292700787780708
+Counts PCA-64,pathology region,0,16,0.39913462301567915
+Counts PCA-64,pathology region,0,17,0.43452485388036893
+Counts PCA-64,pathology region,0,18,0.20403135700585118
+Counts PCA-64,pathology region,0,19,0.5820414521197032
+Counts PCA-64,region composition,0,0,0.8285319596747106
+Counts PCA-64,region composition,0,1,0.8119675776648858
+Counts PCA-64,region composition,0,2,0.8627200581921327
+Counts PCA-64,region composition,0,3,0.8133370074589091
+Counts PCA-64,region composition,0,4,0.8059697902337047
+Counts PCA-64,region composition,0,5,0.7669707469147365
+Counts PCA-64,region composition,0,6,0.7512048351466566
+Counts PCA-64,region composition,0,7,0.5799997594126373
+Counts PCA-64,region composition,0,8,0.7642716241497841
+Counts PCA-64,region composition,0,9,0.8266279331285432
+Counts PCA-64,region composition,0,10,0.7906944633316403
+Counts PCA-64,region composition,0,11,0.7719666512759978
+Counts PCA-64,region composition,0,12,0.796972711478924
+Counts PCA-64,region composition,0,13,0.7874970632763159
+Counts PCA-64,region composition,0,14,0.8272310365700329
+Counts PCA-64,region composition,0,15,0.7356007012196156
+Counts PCA-64,region composition,0,16,0.7615670374799158
+Counts PCA-64,region composition,0,17,0.7631984518238254
+Counts PCA-64,region composition,0,18,0.744283337564708
+Counts PCA-64,region composition,0,19,0.6250271178428194
+Counts PCA-64,breast niche,0,0,0.7411740934239256
+Counts PCA-64,breast niche,0,1,0.6220292274489235
+Counts PCA-64,breast niche,0,2,0.7071584832280019
+Counts PCA-64,breast niche,0,3,0.32270687854793745

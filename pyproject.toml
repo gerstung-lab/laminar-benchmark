@@ -1,0 +1,66 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "laminar-benchmark"
+version = "1.0.0"
+description = "Fold-level records and code that rebuild the tables, the Elo figure and the tests of the Laminar benchmark."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Elyas Heidari" }]
+keywords = ["spatial transcriptomics", "benchmark", "tissue embedding"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Typing :: Typed",
+]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "ruff==0.17.5",
+    "pre-commit>=3.7",
+    "build>=1.2",
+    "twine>=5",
+]
+
+[project.scripts]
+laminar-benchmark = "laminar_benchmark.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/gerstung-lab/laminar-benchmark"
+Paper = "https://arxiv.org/abs/2612.12003"
+Model = "https://github.com/gerstung-lab/laminar"
+Source = "https://github.com/gerstung-lab/laminar-benchmark"
+Issues = "https://github.com/gerstung-lab/laminar-benchmark/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/laminar_benchmark"]
+
+# The records of the public cohorts travel inside the wheel, so the documented rebuild works after pip install.
+[tool.hatch.build.targets.wheel.force-include]
+"records/fold_scores.csv" = "laminar_benchmark/records/fold_scores.csv"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src"]
+addopts = "-q --doctest-modules"

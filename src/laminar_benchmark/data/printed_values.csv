@@ -1,0 +1,431 @@
+table,row,column,value
+table1,Laminar,cell type median,.701
+table1,Laminar,cell type sd,.09
+table1,Laminar,gene imputation median,.684
+table1,Laminar,gene imputation sd,.08
+table1,Laminar,pathology region median,.405
+table1,Laminar,pathology region sd,.21
+table1,Laminar,region composition median,.897
+table1,Laminar,region composition sd,.03
+table1,Laminar,breast niche median,.708
+table1,Laminar,breast niche sd,.18
+table1,Laminar,WHO grade median,.454
+table1,Laminar,WHO grade sd,.23
+table1,Laminar,methylation subclass median,.541
+table1,Laminar,methylation subclass sd,.23
+table1,Laminar,mean rank,1.86
+table1,Laminar,Elo,1674
+table1,scGPT-spatial,cell type median,.733
+table1,scGPT-spatial,cell type sd,.09
+table1,scGPT-spatial,gene imputation median,.721
+table1,scGPT-spatial,gene imputation sd,.07
+table1,scGPT-spatial,pathology region median,.369
+table1,scGPT-spatial,pathology region sd,.20
+table1,scGPT-spatial,region composition median,.824
+table1,scGPT-spatial,region composition sd,.08
+table1,scGPT-spatial,breast niche median,.696
+table1,scGPT-spatial,breast niche sd,.19
+table1,scGPT-spatial,WHO grade median,.314
+table1,scGPT-spatial,WHO grade sd,.22
+table1,scGPT-spatial,methylation subclass median,.431
+table1,scGPT-spatial,methylation subclass sd,.23
+table1,scGPT-spatial,mean rank,5.43
+table1,scGPT-spatial,Elo,1631
+table1,SToFM-CE,cell type median,.697
+table1,SToFM-CE,cell type sd,.09
+table1,SToFM-CE,gene imputation median,.669
+table1,SToFM-CE,gene imputation sd,.09
+table1,SToFM-CE,pathology region median,.392
+table1,SToFM-CE,pathology region sd,.19
+table1,SToFM-CE,region composition median,.821
+table1,SToFM-CE,region composition sd,.06
+table1,SToFM-CE,breast niche median,.566
+table1,SToFM-CE,breast niche sd,.18
+table1,SToFM-CE,WHO grade median,.193
+table1,SToFM-CE,WHO grade sd,.16
+table1,SToFM-CE,methylation subclass median,.477
+table1,SToFM-CE,methylation subclass sd,.22
+table1,SToFM-CE,mean rank,7.14
+table1,SToFM-CE,Elo,1506
+table1,Nicheformer,cell type median,.688
+table1,Nicheformer,cell type sd,.08
+table1,Nicheformer,gene imputation median,.664
+table1,Nicheformer,gene imputation sd,.08
+table1,Nicheformer,pathology region median,.373
+table1,Nicheformer,pathology region sd,.19
+table1,Nicheformer,region composition median,.811
+table1,Nicheformer,region composition sd,.05
+table1,Nicheformer,breast niche median,.660
+table1,Nicheformer,breast niche sd,.21
+table1,Nicheformer,WHO grade median,.133
+table1,Nicheformer,WHO grade sd,.20
+table1,Nicheformer,methylation subclass median,.507
+table1,Nicheformer,methylation subclass sd,.21
+table1,Nicheformer,mean rank,8.07
+table1,Nicheformer,Elo,1514
+table1,UCE-4L,cell type median,.694
+table1,UCE-4L,cell type sd,.09
+table1,UCE-4L,gene imputation median,.686
+table1,UCE-4L,gene imputation sd,.07
+table1,UCE-4L,pathology region median,.350
+table1,UCE-4L,pathology region sd,.19
+table1,UCE-4L,region composition median,.802
+table1,UCE-4L,region composition sd,.05
+table1,UCE-4L,breast niche median,.609
+table1,UCE-4L,breast niche sd,.19
+table1,UCE-4L,WHO grade median,.308
+table1,UCE-4L,WHO grade sd,.22
+table1,UCE-4L,methylation subclass median,.391
+table1,UCE-4L,methylation subclass sd,.20
+table1,UCE-4L,mean rank,8.43
+table1,UCE-4L,Elo,1485
+table1,TERRA-96,cell type median,.679
+table1,TERRA-96,cell type sd,.11
+table1,TERRA-96,gene imputation median,.632
+table1,TERRA-96,gene imputation sd,.08
+table1,TERRA-96,pathology region median,.343
+table1,TERRA-96,pathology region sd,.21
+table1,TERRA-96,region composition median,.810
+table1,TERRA-96,region composition sd,.06
+table1,TERRA-96,breast niche median,.729
+table1,TERRA-96,breast niche sd,.29
+table1,TERRA-96,WHO grade median,.248
+table1,TERRA-96,WHO grade sd,.21
+table1,TERRA-96,methylation subclass median,.438
+table1,TERRA-96,methylation subclass sd,.23
+table1,TERRA-96,mean rank,8.00
+table1,TERRA-96,Elo,1505
+table1,TERRA-112,cell type median,.677
+table1,TERRA-112,cell type sd,.10
+table1,TERRA-112,gene imputation median,.606
+table1,TERRA-112,gene imputation sd,.08
+table1,TERRA-112,pathology region median,.384
+table1,TERRA-112,pathology region sd,.21
+table1,TERRA-112,region composition median,.834
+table1,TERRA-112,region composition sd,.05
+table1,TERRA-112,breast niche median,.703
+table1,TERRA-112,breast niche sd,.23
+table1,TERRA-112,WHO grade median,.128
+table1,TERRA-112,WHO grade sd,.27
+table1,TERRA-112,methylation subclass median,.460
+table1,TERRA-112,methylation subclass sd,.23
+table1,TERRA-112,mean rank,8.07
+table1,TERRA-112,Elo,1525
+table1,Novae,cell type median,.373
+table1,Novae,cell type sd,.08
+table1,Novae,gene imputation median,.611
+table1,Novae,gene imputation sd,.09
+table1,Novae,pathology region median,.305
+table1,Novae,pathology region sd,.22
+table1,Novae,region composition median,.862
+table1,Novae,region composition sd,.04
+table1,Novae,breast niche median,.794
+table1,Novae,breast niche sd,.13
+table1,Novae,WHO grade median,.154
+table1,Novae,WHO grade sd,.24
+table1,Novae,methylation subclass median,.460
+table1,Novae,methylation subclass sd,.15
+table1,Novae,mean rank,8.79
+table1,Novae,Elo,1470
+table1,SToFM,cell type median,.640
+table1,SToFM,cell type sd,.10
+table1,SToFM,gene imputation median,.658
+table1,SToFM,gene imputation sd,.09
+table1,SToFM,pathology region median,.316
+table1,SToFM,pathology region sd,.22
+table1,SToFM,region composition median,.801
+table1,SToFM,region composition sd,.04
+table1,SToFM,breast niche median,.542
+table1,SToFM,breast niche sd,.19
+table1,SToFM,WHO grade median,.194
+table1,SToFM,WHO grade sd,.14
+table1,SToFM,methylation subclass median,.471
+table1,SToFM,methylation subclass sd,.22
+table1,SToFM,mean rank,10.43
+table1,SToFM,Elo,1430
+table1,AnyGraph,cell type median,.390
+table1,AnyGraph,cell type sd,.10
+table1,AnyGraph,gene imputation median,.591
+table1,AnyGraph,gene imputation sd,.10
+table1,AnyGraph,pathology region median,.320
+table1,AnyGraph,pathology region sd,.21
+table1,AnyGraph,region composition median,.766
+table1,AnyGraph,region composition sd,.06
+table1,AnyGraph,breast niche median,.669
+table1,AnyGraph,breast niche sd,.17
+table1,AnyGraph,WHO grade median,.350
+table1,AnyGraph,WHO grade sd,.16
+table1,AnyGraph,methylation subclass median,.540
+table1,AnyGraph,methylation subclass sd,.18
+table1,AnyGraph,mean rank,8.93
+table1,AnyGraph,Elo,1435
+table1,scVI,cell type median,.674
+table1,scVI,cell type sd,.09
+table1,scVI,gene imputation median,.521
+table1,scVI,gene imputation sd,.11
+table1,scVI,pathology region median,.432
+table1,scVI,pathology region sd,.20
+table1,scVI,region composition median,.779
+table1,scVI,region composition sd,.05
+table1,scVI,breast niche median,.694
+table1,scVI,breast niche sd,.13
+table1,scVI,WHO grade median,.327
+table1,scVI,WHO grade sd,.19
+table1,scVI,methylation subclass median,.518
+table1,scVI,methylation subclass sd,.20
+table1,scVI,mean rank,7.43
+table1,scVI,Elo,1473
+table1,BANKSY,cell type median,.688
+table1,BANKSY,cell type sd,.12
+table1,BANKSY,pathology region median,.299
+table1,BANKSY,pathology region sd,.23
+table1,BANKSY,region composition median,.733
+table1,BANKSY,region composition sd,.05
+table1,BANKSY,breast niche median,.686
+table1,BANKSY,breast niche sd,.12
+table1,BANKSY,WHO grade median,.239
+table1,BANKSY,WHO grade sd,.17
+table1,BANKSY,methylation subclass median,.529
+table1,BANKSY,methylation subclass sd,.21
+table1,BANKSY,mean rank,9.42
+table1,BANKSY,Elo,1461
+table1,CellCharter,cell type median,.152
+table1,CellCharter,cell type sd,.07
+table1,CellCharter,gene imputation median,.509
+table1,CellCharter,gene imputation sd,.11
+table1,CellCharter,pathology region median,.105
+table1,CellCharter,pathology region sd,.26
+table1,CellCharter,region composition median,.820
+table1,CellCharter,region composition sd,.05
+table1,CellCharter,breast niche median,.029
+table1,CellCharter,breast niche sd,.05
+table1,CellCharter,WHO grade median,.165
+table1,CellCharter,WHO grade sd,.16
+table1,CellCharter,methylation subclass median,.300
+table1,CellCharter,methylation subclass sd,.19
+table1,CellCharter,mean rank,12.86
+table1,CellCharter,Elo,1228
+table1,Raw counts,cell type median,.698
+table1,Raw counts,cell type sd,.10
+table1,Raw counts,gene imputation median,.208
+table1,Raw counts,gene imputation sd,.04
+table1,Raw counts,pathology region median,.371
+table1,Raw counts,pathology region sd,.19
+table1,Raw counts,region composition median,.780
+table1,Raw counts,region composition sd,.07
+table1,Raw counts,breast niche median,.663
+table1,Raw counts,breast niche sd,.20
+table1,Raw counts,WHO grade median,.450
+table1,Raw counts,WHO grade sd,.19
+table1,Raw counts,methylation subclass median,.540
+table1,Raw counts,methylation subclass sd,.23
+table1,Raw counts,mean rank,7.14
+table1,Raw counts,Elo,1500
+table1,Counts PCA-64,cell type median,.698
+table1,Counts PCA-64,cell type sd,.10
+table1,Counts PCA-64,gene imputation median,.208
+table1,Counts PCA-64,gene imputation sd,.04
+table1,Counts PCA-64,pathology region median,.398
+table1,Counts PCA-64,pathology region sd,.19
+table1,Counts PCA-64,region composition median,.780
+table1,Counts PCA-64,region composition sd,.07
+table1,Counts PCA-64,breast niche median,.665
+table1,Counts PCA-64,breast niche sd,.19
+table1,Counts PCA-64,WHO grade median,.448
+table1,Counts PCA-64,WHO grade sd,.16
+table1,Counts PCA-64,methylation subclass median,.480
+table1,Counts PCA-64,methylation subclass sd,.20
+table1,Counts PCA-64,mean rank,7.21
+table1,Counts PCA-64,Elo,1464
+rank by task,Laminar,cell type,2
+rank by task,Laminar,gene imputation,3
+rank by task,Laminar,pathology region,2
+rank by task,Laminar,region composition,1
+rank by task,Laminar,breast niche,3
+rank by task,Laminar,WHO grade,1
+rank by task,Laminar,methylation subclass,1
+rank by task,scGPT-spatial,cell type,1
+rank by task,scGPT-spatial,gene imputation,1
+rank by task,scGPT-spatial,pathology region,8
+rank by task,scGPT-spatial,region composition,4
+rank by task,scGPT-spatial,breast niche,5
+rank by task,scGPT-spatial,WHO grade,6
+rank by task,scGPT-spatial,methylation subclass,13
+rank by task,SToFM-CE,cell type,5
+rank by task,SToFM-CE,gene imputation,4
+rank by task,SToFM-CE,pathology region,4
+rank by task,SToFM-CE,region composition,5
+rank by task,SToFM-CE,breast niche,13
+rank by task,SToFM-CE,WHO grade,11
+rank by task,SToFM-CE,methylation subclass,8
+rank by task,Nicheformer,cell type,7.5
+rank by task,Nicheformer,gene imputation,5
+rank by task,Nicheformer,pathology region,6
+rank by task,Nicheformer,region composition,7
+rank by task,Nicheformer,breast niche,11
+rank by task,Nicheformer,WHO grade,14
+rank by task,Nicheformer,methylation subclass,6
+rank by task,UCE-4L,cell type,6
+rank by task,UCE-4L,gene imputation,2
+rank by task,UCE-4L,pathology region,9
+rank by task,UCE-4L,region composition,9
+rank by task,UCE-4L,breast niche,12
+rank by task,UCE-4L,WHO grade,7
+rank by task,UCE-4L,methylation subclass,14
+rank by task,TERRA-96,cell type,9
+rank by task,TERRA-96,gene imputation,7
+rank by task,TERRA-96,pathology region,10
+rank by task,TERRA-96,region composition,8
+rank by task,TERRA-96,breast niche,2
+rank by task,TERRA-96,WHO grade,8
+rank by task,TERRA-96,methylation subclass,12
+rank by task,TERRA-112,cell type,10
+rank by task,TERRA-112,gene imputation,9
+rank by task,TERRA-112,pathology region,5
+rank by task,TERRA-112,region composition,3
+rank by task,TERRA-112,breast niche,4
+rank by task,TERRA-112,WHO grade,15
+rank by task,TERRA-112,methylation subclass,10.5
+rank by task,Novae,cell type,14
+rank by task,Novae,gene imputation,8
+rank by task,Novae,pathology region,13
+rank by task,Novae,region composition,2
+rank by task,Novae,breast niche,1
+rank by task,Novae,WHO grade,13
+rank by task,Novae,methylation subclass,10.5
+rank by task,SToFM,cell type,12
+rank by task,SToFM,gene imputation,6
+rank by task,SToFM,pathology region,12
+rank by task,SToFM,region composition,10
+rank by task,SToFM,breast niche,14
+rank by task,SToFM,WHO grade,10
+rank by task,SToFM,methylation subclass,9
+rank by task,AnyGraph,cell type,13
+rank by task,AnyGraph,gene imputation,10
+rank by task,AnyGraph,pathology region,11
+rank by task,AnyGraph,region composition,14
+rank by task,AnyGraph,breast niche,8
+rank by task,AnyGraph,WHO grade,4
+rank by task,AnyGraph,methylation subclass,2.5
+rank by task,scVI,cell type,11
+rank by task,scVI,gene imputation,11
+rank by task,scVI,pathology region,1
+rank by task,scVI,region composition,13
+rank by task,scVI,breast niche,6
+rank by task,scVI,WHO grade,5
+rank by task,scVI,methylation subclass,5
+rank by task,BANKSY,cell type,7.5
+rank by task,BANKSY,pathology region,14
+rank by task,BANKSY,region composition,15
+rank by task,BANKSY,breast niche,7
+rank by task,BANKSY,WHO grade,9
+rank by task,BANKSY,methylation subclass,4
+rank by task,CellCharter,cell type,15
+rank by task,CellCharter,gene imputation,12
+rank by task,CellCharter,pathology region,15
+rank by task,CellCharter,region composition,6
+rank by task,CellCharter,breast niche,15
+rank by task,CellCharter,WHO grade,12
+rank by task,CellCharter,methylation subclass,15
+rank by task,Raw counts,cell type,3.5
+rank by task,Raw counts,gene imputation,13.5
+rank by task,Raw counts,pathology region,7
+rank by task,Raw counts,region composition,11.5
+rank by task,Raw counts,breast niche,10
+rank by task,Raw counts,WHO grade,2
+rank by task,Raw counts,methylation subclass,2.5
+rank by task,Counts PCA-64,cell type,3.5
+rank by task,Counts PCA-64,gene imputation,13.5
+rank by task,Counts PCA-64,pathology region,3
+rank by task,Counts PCA-64,region composition,11.5
+rank by task,Counts PCA-64,breast niche,9
+rank by task,Counts PCA-64,WHO grade,3
+rank by task,Counts PCA-64,methylation subclass,7
+rank range,Laminar,min,1
+rank range,Laminar,max,3
+rank range,scGPT-spatial,min,1
+rank range,scGPT-spatial,max,13
+rank range,TERRA-112,min,3
+rank range,TERRA-112,max,15
+rank range,Nicheformer,min,5
+rank range,Nicheformer,max,14
+rank range,SToFM-CE,min,4
+rank range,SToFM-CE,max,13
+rank range,TERRA-96,min,2
+rank range,TERRA-96,max,12
+rank range,Raw counts,min,2
+rank range,Raw counts,max,13.5
+rank range,UCE-4L,min,2
+rank range,UCE-4L,max,14
+rank range,scVI,min,1
+rank range,scVI,max,13
+rank range,Novae,min,1
+rank range,Novae,max,14
+rank range,Counts PCA-64,min,3
+rank range,Counts PCA-64,max,13.5
+rank range,BANKSY,min,4
+rank range,BANKSY,max,15
+rank range,AnyGraph,min,2.5
+rank range,AnyGraph,max,14
+rank range,SToFM,min,6
+rank range,SToFM,max,14
+rank range,CellCharter,min,6
+rank range,CellCharter,max,15
+mean rank by scale,Laminar,cell,2.50
+mean rank by scale,Laminar,multicellular,2.00
+mean rank by scale,Laminar,tissue core,1.00
+mean rank by scale,scGPT-spatial,cell,1.00
+mean rank by scale,scGPT-spatial,multicellular,5.67
+mean rank by scale,scGPT-spatial,tissue core,9.50
+mean rank by scale,TERRA-112,cell,9.50
+mean rank by scale,TERRA-112,multicellular,4.00
+mean rank by scale,TERRA-112,tissue core,12.75
+rank of mean rank by scale,Laminar,cell,2
+rank of mean rank by scale,Laminar,multicellular,1
+rank of mean rank by scale,Laminar,tissue core,1
+rank of mean rank by scale,scGPT-spatial,cell,1
+rank of mean rank by scale,scGPT-spatial,multicellular,4
+rank of mean rank by scale,scGPT-spatial,tissue core,7
+rank of mean rank by scale,TERRA-112,cell,11
+rank of mean rank by scale,TERRA-112,multicellular,2
+rank of mean rank by scale,TERRA-112,tissue core,14
+summary,Laminar,median above in pairs,91
+summary,Laminar,subsets with best mean rank,64
+summary,Laminar,significantly higher tests,19
+summary,Laminar,significantly lower tests,1
+summary,Laminar,comparators significantly below in combined test,12
+summary,Laminar,bootstrap refits with highest Elo (percent),99.9
+summary,Laminar,mean rank without region composition,2.00
+summary,scGPT-spatial,mean rank without region composition,5.67
+summary,Laminar,S over five multicellular and tissue-core tasks against scGPT-spatial,3.49
+summary,Laminar,comparators significantly below on pathology region,6
+summary,Laminar,comparators significantly below on WHO grade,9
+summary,Laminar,shift over Raw counts on pathology region,.045
+summary,Laminar,adjusted p over Raw counts on pathology region,.020
+summary,Laminar,shift over scVI on pathology region,-.003
+combined test,CellCharter,S,8.35
+combined test,CellCharter,adjusted p,<.001
+combined test,SToFM,S,6.53
+combined test,SToFM,adjusted p,<.001
+combined test,Novae,S,5.98
+combined test,Novae,adjusted p,<.001
+combined test,UCE-4L,S,4.63
+combined test,UCE-4L,adjusted p,<.001
+combined test,TERRA-112,S,4.47
+combined test,TERRA-112,adjusted p,<.001
+combined test,SToFM-CE,S,4.43
+combined test,SToFM-CE,adjusted p,<.001
+combined test,TERRA-96,S,4.28
+combined test,TERRA-96,adjusted p,<.001
+combined test,Counts PCA-64,S,4.00
+combined test,Counts PCA-64,adjusted p,<.001
+combined test,BANKSY,S,3.99
+combined test,BANKSY,adjusted p,<.001
+combined test,Nicheformer,S,3.84
+combined test,Nicheformer,adjusted p,<.001
+combined test,scVI,S,3.70
+combined test,scVI,adjusted p,<.001
+combined test,Raw counts,S,2.67
+combined test,Raw counts,adjusted p,.008
+combined test,scGPT-spatial,S,0.72
+combined test,scGPT-spatial,adjusted p,.48
